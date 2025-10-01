@@ -1,0 +1,12 @@
+{
+  "name": "app",
+  "private": true,
+  "scripts": {
+    "build": "bun bun.config.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@killusions/bun-plugin-vue": "^0.2.2",
+    "vue": "^3.5.22"
+  }
+}
